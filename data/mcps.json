@@ -1,0 +1,443 @@
+[
+  {
+    "id": "github",
+    "name": "GitHub MCP Server",
+    "category": "개발/코드",
+    "description_ko": "GitHub 저장소를 Claude가 직접 읽고 쓸 수 있게 합니다. PR 생성, 이슈 조회, 코드 검색, 브랜치 관리 등 GitHub 작업을 Claude와 대화하듯 처리할 수 있습니다.",
+    "install_code": "npx @modelcontextprotocol/server-github",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/github",
+    "tags": ["github", "코드", "PR", "이슈", "개발", "저장소"]
+  },
+  {
+    "id": "filesystem",
+    "name": "Filesystem MCP Server",
+    "category": "파일/폴더",
+    "description_ko": "내 컴퓨터의 파일과 폴더를 Claude가 읽고 쓸 수 있게 합니다. 로컬 파일 분석, 문서 정리, 코드 파일 자동 수정 등에 활용됩니다.",
+    "install_code": "npx @modelcontextprotocol/server-filesystem /path/to/your/folder",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "tags": ["파일", "폴더", "로컬", "문서", "파일시스템"]
+  },
+  {
+    "id": "brave-search",
+    "name": "Brave Search MCP",
+    "category": "검색/정보",
+    "description_ko": "Brave 검색엔진을 통해 최신 웹 정보를 검색합니다. Claude가 인터넷을 검색해서 최신 뉴스, 가격, 정보를 찾아줄 수 있습니다.",
+    "install_code": "npx @modelcontextprotocol/server-brave-search",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search",
+    "tags": ["검색", "웹", "인터넷", "뉴스", "정보"]
+  },
+  {
+    "id": "puppeteer",
+    "name": "Puppeteer MCP Server",
+    "category": "웹 자동화",
+    "description_ko": "웹 브라우저를 자동으로 조작합니다. 웹사이트 스크래핑, 자동 로그인, 스크린샷 캡처, 반복 클릭 작업 등을 Claude가 대신 해줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-puppeteer",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer",
+    "tags": ["자동화", "크롤링", "스크래핑", "브라우저", "웹"]
+  },
+  {
+    "id": "postgres",
+    "name": "PostgreSQL MCP Server",
+    "category": "데이터베이스",
+    "description_ko": "PostgreSQL 데이터베이스에 연결해서 SQL 쿼리를 실행합니다. 데이터 분석, 보고서 생성, DB 조회를 자연어로 할 수 있습니다.",
+    "install_code": "npx @modelcontextprotocol/server-postgres postgresql://user:pass@localhost/dbname",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+    "tags": ["데이터베이스", "SQL", "DB", "쿼리", "데이터"]
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite MCP Server",
+    "category": "데이터베이스",
+    "description_ko": "SQLite 데이터베이스 파일을 읽고 분석합니다. 앱 데이터, 로컬 DB 파일을 Claude가 분석해서 인사이트를 뽑아줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-sqlite /path/to/database.db",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+    "tags": ["SQLite", "데이터베이스", "DB", "로컬"]
+  },
+  {
+    "id": "slack",
+    "name": "Slack MCP Server",
+    "category": "협업/커뮤니케이션",
+    "description_ko": "Slack 워크스페이스에서 메시지를 검색하고 보냅니다. 특정 채널 요약, 팀 공지 자동화, 메시지 검색을 Claude가 처리합니다.",
+    "install_code": "npx @modelcontextprotocol/server-slack",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/slack",
+    "tags": ["슬랙", "메시지", "협업", "팀", "채팅"]
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive MCP",
+    "category": "파일/문서",
+    "description_ko": "구글 드라이브의 파일을 읽고 검색합니다. 구글 독스, 스프레드시트, 프레젠테이션을 Claude가 분석하고 요약해줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-gdrive",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive",
+    "tags": ["구글드라이브", "문서", "스프레드시트", "구글", "클라우드"]
+  },
+  {
+    "id": "notion",
+    "name": "Notion MCP Server",
+    "category": "노트/문서",
+    "description_ko": "Notion 페이지와 데이터베이스를 읽고 씁니다. 노션 문서 요약, 페이지 자동 생성, 데이터베이스 조회를 Claude가 처리합니다.",
+    "install_code": "npx @notionhq/notion-mcp-server",
+    "homepage_url": "https://github.com/makenotion/notion-mcp-server",
+    "tags": ["노션", "문서", "노트", "데이터베이스", "정리"]
+  },
+  {
+    "id": "youtube-transcript",
+    "name": "YouTube Transcript MCP",
+    "category": "미디어/콘텐츠",
+    "description_ko": "YouTube 영상의 자막을 추출합니다. 영상 내용 요약, 자막 번역, 강의 내용 정리를 자동으로 처리할 수 있습니다.",
+    "install_code": "npx @kimtaeyoon83/mcp-server-youtube-transcript",
+    "homepage_url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+    "tags": ["유튜브", "자막", "영상", "번역", "요약", "강의"]
+  },
+  {
+    "id": "fetch",
+    "name": "Fetch MCP Server",
+    "category": "웹/API",
+    "description_ko": "웹페이지나 API를 가져와서 내용을 분석합니다. 특정 웹사이트의 내용을 읽거나, REST API 응답을 처리할 때 사용합니다.",
+    "install_code": "npx @modelcontextprotocol/server-fetch",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
+    "tags": ["웹", "API", "HTTP", "크롤링", "데이터수집"]
+  },
+  {
+    "id": "memory",
+    "name": "Memory MCP Server",
+    "category": "AI 메모리",
+    "description_ko": "Claude가 대화 간에 정보를 기억하게 합니다. 사용자 선호도, 프로젝트 맥락, 중요한 정보를 세션이 끊겨도 기억할 수 있습니다.",
+    "install_code": "npx @modelcontextprotocol/server-memory",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/memory",
+    "tags": ["메모리", "기억", "컨텍스트", "개인화", "저장"]
+  },
+  {
+    "id": "sequential-thinking",
+    "name": "Sequential Thinking MCP",
+    "category": "AI 추론",
+    "description_ko": "복잡한 문제를 단계별로 분해해서 생각합니다. 어려운 분석, 계획 수립, 다단계 작업에서 Claude의 사고 품질을 높여줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-sequential-thinking",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking",
+    "tags": ["추론", "분석", "계획", "문제해결", "단계별"]
+  },
+  {
+    "id": "exa",
+    "name": "Exa Search MCP",
+    "category": "검색/정보",
+    "description_ko": "AI에 최적화된 시맨틱 검색 엔진입니다. 일반 키워드 검색보다 의미 기반으로 더 정확한 결과를 가져옵니다. 리서치, 정보 수집에 탁월합니다.",
+    "install_code": "npx exa-mcp-server",
+    "homepage_url": "https://github.com/exa-labs/exa-mcp-server",
+    "tags": ["검색", "AI검색", "리서치", "정보수집", "시맨틱"]
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl MCP",
+    "category": "웹 스크래핑",
+    "description_ko": "웹사이트를 AI가 읽기 좋은 형태로 변환해서 가져옵니다. 복잡한 웹페이지도 깔끔하게 정리된 텍스트로 추출해줍니다.",
+    "install_code": "npx firecrawl-mcp",
+    "homepage_url": "https://github.com/mendableai/firecrawl-mcp-server",
+    "tags": ["스크래핑", "크롤링", "웹수집", "데이터추출", "웹"]
+  },
+  {
+    "id": "excel",
+    "name": "Excel MCP Server",
+    "category": "스프레드시트",
+    "description_ko": "엑셀 파일을 읽고 수정합니다. 데이터 분석, 자동 서식 적용, 차트 생성 등 엑셀 작업을 Claude가 자동으로 처리합니다.",
+    "install_code": "npx @negokaz/excel-mcp-server",
+    "homepage_url": "https://github.com/negokaz/excel-mcp-server",
+    "tags": ["엑셀", "스프레드시트", "데이터", "분석", "표"]
+  },
+  {
+    "id": "aws-kb-retrieval",
+    "name": "AWS Knowledge Base MCP",
+    "category": "클라우드/AWS",
+    "description_ko": "AWS 서비스 문서와 지식베이스를 검색합니다. AWS 서비스 설정, 오류 해결, 아키텍처 조언을 Claude가 도와줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-aws-kb-retrieval",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/aws-kb-retrieval",
+    "tags": ["AWS", "클라우드", "인프라", "서버", "지식베이스"]
+  },
+  {
+    "id": "google-maps",
+    "name": "Google Maps MCP",
+    "category": "위치/지도",
+    "description_ko": "구글 맵스 데이터를 가져옵니다. 주소 검색, 장소 정보, 경로 계산 등 지도 관련 작업을 Claude가 처리합니다.",
+    "install_code": "npx @modelcontextprotocol/server-google-maps",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/google-maps",
+    "tags": ["지도", "위치", "구글맵", "주소", "장소"]
+  },
+  {
+    "id": "linear",
+    "name": "Linear MCP Server",
+    "category": "프로젝트 관리",
+    "description_ko": "Linear 이슈 트래커와 연동됩니다. 이슈 생성, 상태 업데이트, 프로젝트 현황 조회를 Claude가 자연어로 처리합니다.",
+    "install_code": "npx @linear/mcp-server",
+    "homepage_url": "https://github.com/linear/linear-mcp-server",
+    "tags": ["이슈", "프로젝트관리", "Linear", "태스크", "개발"]
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry MCP Server",
+    "category": "모니터링/오류",
+    "description_ko": "Sentry 오류 모니터링 데이터를 조회합니다. 발생한 오류 분석, 오류 패턴 파악, 해결 방법 제안을 Claude가 도와줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-sentry",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sentry",
+    "tags": ["오류", "모니터링", "Sentry", "디버깅", "로그"]
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail MCP Server",
+    "category": "이메일",
+    "description_ko": "Gmail을 읽고 이메일을 보냅니다. 이메일 자동 분류, 요약, 답장 초안 작성, 특정 메일 검색을 Claude가 처리합니다.",
+    "install_code": "npx @gptscript-ai/gmail-mcp-server",
+    "homepage_url": "https://github.com/gptscript-ai/gmail-mcp-server",
+    "tags": ["이메일", "Gmail", "메일", "자동화", "커뮤니케이션"]
+  },
+  {
+    "id": "calendar",
+    "name": "Google Calendar MCP",
+    "category": "일정 관리",
+    "description_ko": "구글 캘린더를 읽고 일정을 만듭니다. 일정 요약, 미팅 예약, 일정 충돌 확인, 리마인더 설정을 Claude가 처리합니다.",
+    "install_code": "npx @modelcontextprotocol/server-google-calendar",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers",
+    "tags": ["캘린더", "일정", "미팅", "스케줄", "구글"]
+  },
+  {
+    "id": "docker",
+    "name": "Docker MCP Server",
+    "category": "개발/인프라",
+    "description_ko": "Docker 컨테이너를 관리합니다. 컨테이너 실행, 중지, 로그 확인, 이미지 관리를 Claude가 명령어 없이 처리합니다.",
+    "install_code": "npx docker-mcp",
+    "homepage_url": "https://github.com/docker/mcp-servers",
+    "tags": ["Docker", "컨테이너", "인프라", "DevOps", "개발환경"]
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe MCP Server",
+    "category": "결제/금융",
+    "description_ko": "Stripe 결제 데이터를 조회합니다. 매출 현황, 결제 내역, 고객 정보, 구독 상태를 Claude가 분석하고 요약합니다.",
+    "install_code": "npx @stripe/mcp",
+    "homepage_url": "https://github.com/stripe/stripe-mcp",
+    "tags": ["결제", "Stripe", "매출", "금융", "구독"]
+  },
+  {
+    "id": "figma",
+    "name": "Figma MCP Server",
+    "category": "디자인",
+    "description_ko": "Figma 디자인 파일을 읽습니다. 컴포넌트 정보 추출, 디자인 토큰 조회, 레이아웃 분석을 Claude가 처리해 개발 작업을 도와줍니다.",
+    "install_code": "npx figma-mcp",
+    "homepage_url": "https://github.com/GLaDOS-418/mcp-figma",
+    "tags": ["Figma", "디자인", "UI", "컴포넌트", "개발"]
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian MCP Server",
+    "category": "노트/지식관리",
+    "description_ko": "Obsidian 노트를 읽고 씁니다. 노트 검색, 링크 분석, 새 노트 생성을 Claude가 처리해 지식 관리를 자동화합니다.",
+    "install_code": "npx mcp-obsidian",
+    "homepage_url": "https://github.com/MarkusPfundstein/mcp-obsidian",
+    "tags": ["Obsidian", "노트", "지식관리", "마크다운", "PKM"]
+  },
+  {
+    "id": "todoist",
+    "name": "Todoist MCP Server",
+    "category": "할일 관리",
+    "description_ko": "Todoist 할일 목록을 읽고 씁니다. 할일 추가, 완료 처리, 프로젝트 정리를 Claude와 대화하듯 처리할 수 있습니다.",
+    "install_code": "npx todoist-mcp-server",
+    "homepage_url": "https://github.com/abhiz123/todoist-mcp-server",
+    "tags": ["할일", "TODO", "Todoist", "생산성", "태스크"]
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright MCP Server",
+    "category": "테스트/자동화",
+    "description_ko": "Playwright로 브라우저 테스트를 자동화합니다. 웹 애플리케이션의 기능 테스트, E2E 테스트, UI 검증을 Claude가 작성합니다.",
+    "install_code": "npx @playwright/mcp@latest",
+    "homepage_url": "https://github.com/microsoft/playwright-mcp",
+    "tags": ["테스트", "자동화", "E2E", "Playwright", "QA"]
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel MCP Server",
+    "category": "배포/호스팅",
+    "description_ko": "Vercel 배포 현황을 조회하고 관리합니다. 배포 상태, 도메인 설정, 환경 변수 관리를 Claude가 처리합니다.",
+    "install_code": "npx @vercel/mcp-adapter",
+    "homepage_url": "https://vercel.com/docs/mcp",
+    "tags": ["배포", "Vercel", "호스팅", "서버리스", "웹"]
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit MCP Server",
+    "category": "소셜/커뮤니티",
+    "description_ko": "Reddit 게시물과 댓글을 검색하고 읽습니다. 특정 주제의 커뮤니티 반응 분석, 트렌드 파악, 여론 조사에 활용됩니다.",
+    "install_code": "npx reddit-mcp-server",
+    "homepage_url": "https://github.com/adhikasp/mcp-reddit",
+    "tags": ["Reddit", "커뮤니티", "소셜", "트렌드", "여론"]
+  },
+  {
+    "id": "twitter",
+    "name": "Twitter/X MCP Server",
+    "category": "소셜미디어",
+    "description_ko": "Twitter/X 데이터를 검색하고 분석합니다. 트위터 트렌드 파악, 특정 키워드 모니터링, 소셜 반응 분석에 활용됩니다.",
+    "install_code": "npx twitter-mcp-server",
+    "homepage_url": "https://github.com/vidhupv/x-mcp",
+    "tags": ["트위터", "X", "소셜미디어", "트렌드", "SNS"]
+  },
+  {
+    "id": "airtable",
+    "name": "Airtable MCP Server",
+    "category": "데이터베이스/협업",
+    "description_ko": "Airtable 데이터베이스를 읽고 씁니다. 레코드 검색, 데이터 추가, 뷰 조회를 Claude가 처리해 Airtable 작업을 자동화합니다.",
+    "install_code": "npx airtable-mcp-server",
+    "homepage_url": "https://github.com/domdomegg/airtable-mcp-server",
+    "tags": ["Airtable", "데이터베이스", "협업", "노코드", "관리"]
+  },
+  {
+    "id": "jira",
+    "name": "Jira MCP Server",
+    "category": "프로젝트 관리",
+    "description_ko": "Jira 이슈를 조회하고 생성합니다. 스프린트 현황, 이슈 상태 업데이트, 백로그 관리를 Claude가 자연어로 처리합니다.",
+    "install_code": "npx @kftech/mcp-jira",
+    "homepage_url": "https://github.com/kftech/mcp-jira",
+    "tags": ["Jira", "이슈", "스프린트", "애자일", "프로젝트관리"]
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence MCP Server",
+    "category": "문서/협업",
+    "description_ko": "Confluence 위키 페이지를 읽고 씁니다. 팀 문서 검색, 페이지 요약, 새 문서 작성을 Claude가 처리합니다.",
+    "install_code": "npx confluence-mcp",
+    "homepage_url": "https://github.com/apeyrard/mcp-confluence",
+    "tags": ["Confluence", "문서", "위키", "팀", "협업"]
+  },
+  {
+    "id": "huggingface",
+    "name": "HuggingFace MCP",
+    "category": "AI/머신러닝",
+    "description_ko": "HuggingFace 모델과 데이터셋을 검색하고 활용합니다. AI 모델 찾기, 논문 검색, 모델 정보 조회에 활용됩니다.",
+    "install_code": "npx @evalstate/mcp-hfspace",
+    "homepage_url": "https://github.com/evalstate/mcp-hfspace",
+    "tags": ["AI", "머신러닝", "HuggingFace", "모델", "딥러닝"]
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB MCP Server",
+    "category": "데이터베이스",
+    "description_ko": "MongoDB 데이터베이스를 조회하고 수정합니다. NoSQL 쿼리, 컬렉션 분석, 데이터 집계를 Claude가 자연어로 처리합니다.",
+    "install_code": "npx mongodb-mcp-server",
+    "homepage_url": "https://github.com/kiliczsh/mcp-mongo-server",
+    "tags": ["MongoDB", "NoSQL", "데이터베이스", "쿼리", "데이터"]
+  },
+  {
+    "id": "redis",
+    "name": "Redis MCP Server",
+    "category": "데이터베이스/캐시",
+    "description_ko": "Redis 캐시 데이터를 읽고 씁니다. 캐시 현황 분석, 키 관리, 데이터 만료 설정을 Claude가 처리합니다.",
+    "install_code": "npx redis-mcp-server",
+    "homepage_url": "https://github.com/GeminiWind/mcp-redis",
+    "tags": ["Redis", "캐시", "데이터베이스", "성능", "인메모리"]
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase MCP Server",
+    "category": "데이터베이스/백엔드",
+    "description_ko": "Supabase 백엔드를 관리합니다. 데이터베이스 쿼리, 인증 관리, 스토리지 파일 조회를 Claude가 처리합니다.",
+    "install_code": "npx @supabase/mcp-server-supabase",
+    "homepage_url": "https://github.com/supabase-community/supabase-mcp",
+    "tags": ["Supabase", "백엔드", "데이터베이스", "인증", "BaaS"]
+  },
+  {
+    "id": "naver-search",
+    "name": "Naver Search MCP",
+    "category": "검색/정보 (한국)",
+    "description_ko": "네이버 검색 API를 통해 한국어 정보를 검색합니다. 블로그, 뉴스, 쇼핑, 지식iN 등 네이버 서비스 데이터를 가져올 수 있습니다.",
+    "install_code": "npx naver-mcp-server",
+    "homepage_url": "https://github.com/isnow890/naver-search-mcp",
+    "tags": ["네이버", "한국어", "검색", "블로그", "뉴스"]
+  },
+  {
+    "id": "korean-data",
+    "name": "Korean Data MCP",
+    "category": "한국 데이터",
+    "description_ko": "한국 웹 데이터에 실시간 접근합니다. 네이버 리뷰, 멜론 차트, 당근마켓 매물, 무신사 패션, 한국 뉴스 등을 Claude가 수집합니다.",
+    "install_code": "npx korean-data-mcp",
+    "homepage_url": "https://glama.ai/mcp/servers/leadbrain/korean-data-mcp",
+    "tags": ["한국", "네이버", "멜론", "당근마켓", "한국어"]
+  },
+  {
+    "id": "image-generation",
+    "name": "Image Generation MCP",
+    "category": "이미지 생성",
+    "description_ko": "AI 이미지를 생성합니다. DALL-E나 Stable Diffusion을 통해 Claude와 대화하듯 이미지를 만들고 편집할 수 있습니다.",
+    "install_code": "npx @anthropic-ai/mcp-image-gen",
+    "homepage_url": "https://github.com/suekou/mcp-notion-server",
+    "tags": ["이미지", "생성", "AI", "DALL-E", "디자인"]
+  },
+  {
+    "id": "pdf-reader",
+    "name": "PDF Reader MCP",
+    "category": "문서 처리",
+    "description_ko": "PDF 파일을 읽고 분석합니다. 계약서, 논문, 보고서 등 PDF 문서의 내용을 추출하고 요약할 수 있습니다.",
+    "install_code": "npx pdf-mcp-server",
+    "homepage_url": "https://github.com/sylvainbonnot/mcp-pdf",
+    "tags": ["PDF", "문서", "계약서", "보고서", "추출"]
+  },
+  {
+    "id": "weather",
+    "name": "Weather MCP Server",
+    "category": "날씨/기상",
+    "description_ko": "현재 날씨와 예보를 가져옵니다. 특정 지역의 날씨 정보를 Claude가 실시간으로 조회해서 알려줍니다.",
+    "install_code": "npx @modelcontextprotocol/server-weather",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers",
+    "tags": ["날씨", "기상", "예보", "온도", "날씨정보"]
+  },
+  {
+    "id": "currency-exchange",
+    "name": "Currency Exchange MCP",
+    "category": "금융/환율",
+    "description_ko": "실시간 환율 정보를 가져옵니다. 원화, 달러, 엔화 등 통화 변환과 환율 추이를 Claude가 실시간으로 알려줍니다.",
+    "install_code": "npx currency-mcp-server",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers",
+    "tags": ["환율", "통화", "달러", "금융", "환전"]
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions MCP",
+    "category": "CI/CD",
+    "description_ko": "GitHub Actions 워크플로우를 조회하고 트리거합니다. 빌드 상태 확인, 배포 워크플로우 실행, 실패 원인 분석을 Claude가 처리합니다.",
+    "install_code": "npx github-actions-mcp",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers",
+    "tags": ["GitHub Actions", "CI/CD", "빌드", "배포", "자동화"]
+  },
+  {
+    "id": "browser-use",
+    "name": "Browser Use MCP",
+    "category": "브라우저 자동화",
+    "description_ko": "실제 브라우저를 AI가 조작합니다. 웹 로그인, 양식 작성, 데이터 입력 등 반복적인 브라우저 작업을 자동화합니다.",
+    "install_code": "npx browser-use-mcp",
+    "homepage_url": "https://github.com/browser-use/browser-use",
+    "tags": ["브라우저", "자동화", "웹", "반복작업", "RPA"]
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify MCP Server",
+    "category": "이커머스",
+    "description_ko": "Shopify 스토어 데이터를 조회하고 관리합니다. 주문 현황, 상품 관리, 고객 정보 분석을 Claude가 처리합니다.",
+    "install_code": "npx shopify-mcp-server",
+    "homepage_url": "https://github.com/Shopify/shopify-mcp-server",
+    "tags": ["쇼피파이", "이커머스", "쇼핑몰", "주문", "상품"]
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes MCP Server",
+    "category": "인프라/DevOps",
+    "description_ko": "Kubernetes 클러스터를 관리합니다. 파드 상태 확인, 서비스 조회, 배포 관리를 Claude가 자연어로 처리합니다.",
+    "install_code": "npx @modelcontextprotocol/server-kubernetes",
+    "homepage_url": "https://github.com/Flux159/mcp-server-kubernetes",
+    "tags": ["Kubernetes", "K8s", "인프라", "DevOps", "컨테이너"]
+  },
+  {
+    "id": "speech-to-text",
+    "name": "Speech to Text MCP",
+    "category": "음성/오디오",
+    "description_ko": "음성 파일을 텍스트로 변환합니다. 회의 녹음, 음성 메모, 팟캐스트 내용을 자동으로 텍스트화할 수 있습니다.",
+    "install_code": "npx speech-to-text-mcp",
+    "homepage_url": "https://github.com/modelcontextprotocol/servers",
+    "tags": ["음성", "STT", "전사", "오디오", "텍스트변환"]
+  }
+]
